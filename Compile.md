@@ -3,7 +3,8 @@
 ### 0.Requirement
 - Windows, macOS, Linux
 - c++ compiler(cl, clang, gcc)
-- Qt 5.13.0 +
+- Qt 5.13.0(32 bit) +
+- Cmake
 - Clone this repo fully!!!
 ```
 git clone --recursive https://github.com/TheWanderingCoel/Trojan-Qt5.git
@@ -14,6 +15,14 @@ cd 3rd/qthttpserver
 qmake
 make -j$(nproc) // nmake on Windows
 make install // nmake install on Windows
+cd ../..
+```
+- Yaml-CPP(follow the instruction below to install)
+```
+cd 3rd/yaml-cpp
+cmake .
+make -j$(nproc) // msbuild YAML_CPP.sln /p:Configuration=Release /p:Platform="Win32" on Windows
+cd ../..
 ```
 
 ### 1.Windows
