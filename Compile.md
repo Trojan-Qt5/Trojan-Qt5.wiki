@@ -20,7 +20,7 @@ cd ../..
 - Yaml-CPP(follow the instruction below to install)
 ```
 cd 3rd/yaml-cpp
-cmake .
+cmake . // cmake -G "Visual Studio 16 2019" -A Win32 . on Windows
 make -j$(nproc) // msbuild YAML_CPP.sln /p:Configuration=Release /p:Platform="Win32" on Windows
 cd ../..
 ```
