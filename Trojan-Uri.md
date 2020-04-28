@@ -10,5 +10,10 @@ trojan://password@domain:port#remarks
 
 Trojan Qt5 in version after ``v0.0.7(included)`` support:
 ```
-trojan://password@domain:port?allowinsecure=value&tfo=value#Optional_Base64(remarks)
+trojan://password@domain:port?allowinsecure=value&tfo=value#remarks
+```
+
+Trojan Qt5 in version after ``v1.0.0(included)`` support:
+```
+trojan://Url Encode(password)@domain:port?allowinsecure=value&tfo=value&sni=value&group=Url Encode(value)#Url Encode(remarks)
 ```
